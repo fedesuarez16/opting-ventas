@@ -206,38 +206,38 @@ const LeadCards: React.FC<LeadCardsProps> = ({ leads, onLeadStatusChange, onEdit
     switch (status) {
       case 'frío':
         return {
-          backgroundColor: 'rgb(219, 234, 254)',
-          color: '#1e40af',
+          backgroundColor: 'rgb(var(--c-bg-blue-100))',
+          color: 'rgb(var(--c-text-blue-800))',
           borderColor: '#3b82f6'
         };
       case 'tibio':
         return {
-          backgroundColor: 'rgb(254, 249, 195)',
-          color: '#854d0e',
+          backgroundColor: 'rgb(var(--c-bg-yellow-100))',
+          color: 'rgb(var(--c-text-yellow-800))',
           borderColor: '#eab308'
         };
       case 'caliente':
         return {
-          backgroundColor: 'rgb(254, 226, 226)',
-          color: '#991b1b',
+          backgroundColor: 'rgb(var(--c-bg-red-100))',
+          color: 'rgb(var(--c-text-red-800))',
           borderColor: '#ef4444'
         };
       case 'llamada':
         return {
-          backgroundColor: 'rgb(237, 233, 254)',
-          color: '#5b21b6',
+          backgroundColor: 'rgb(var(--c-bg-violet-100))',
+          color: 'rgb(var(--c-text-violet-800))',
           borderColor: '#8b5cf6'
         };
       case 'visita':
         return {
-          backgroundColor: 'rgb(209, 250, 229)',
-          color: '#065f46',
+          backgroundColor: 'rgb(var(--c-bg-emerald-100))',
+          color: 'rgb(var(--c-text-emerald-800))',
           borderColor: '#10b981'
         };
       default:
         return {
-          backgroundColor: 'rgb(243, 244, 246)',
-          color: '#1f2937',
+          backgroundColor: 'rgb(var(--c-bg-gray-100))',
+          color: 'rgb(var(--c-text-gray-800))',
           borderColor: '#9ca3af'
         };
     }
@@ -394,7 +394,7 @@ const LeadCards: React.FC<LeadCardsProps> = ({ leads, onLeadStatusChange, onEdit
     // Añadir una imagen de arrastre personalizada (opcional)
     const dragImage = document.createElement('div');
     dragImage.textContent = lead.nombreCompleto;
-    dragImage.style.backgroundColor = 'white';
+    dragImage.style.backgroundColor = 'rgb(var(--c-bg-white))';
     dragImage.style.padding = '8px';
     dragImage.style.borderRadius = '4px';
     dragImage.style.boxShadow = '0 2px 4px rgba(0,0,0,0.1)';
@@ -668,8 +668,8 @@ const LeadCards: React.FC<LeadCardsProps> = ({ leads, onLeadStatusChange, onEdit
                                   display: 'flex',
                                   alignItems: 'center',
                                   justifyContent: 'center',
-                                  backgroundColor: '#f3f4f6',
-                                  border: '1px solid #e5e7eb',
+                                  backgroundColor: 'rgb(var(--c-bg-gray-100))',
+                                  border: '1px solid rgb(var(--c-border-gray-200))',
                                   zIndex: 50,
                                   pointerEvents: 'none'
                                 }}

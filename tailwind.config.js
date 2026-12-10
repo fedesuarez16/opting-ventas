@@ -1,6 +1,10 @@
+const darkPalette = require('./tailwind.dark-palette');
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ["class"],
+  // `.dark` lo agrega next-themes en runtime; sin safelist Tailwind purga sus variables.
+  safelist: ["dark"],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
@@ -8,6 +12,10 @@ module.exports = {
   ],
   theme: {
   	extend: {
+  		backgroundColor: darkPalette.backgroundColor,
+  		textColor: darkPalette.textColor,
+  		borderColor: darkPalette.borderColor,
+  		gradientColorStops: darkPalette.backgroundColor,
   		colors: {
   			border: 'hsl(var(--border))',
   			input: 'hsl(var(--input))',
@@ -66,5 +74,5 @@ module.exports = {
   		}
   	}
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [require("tailwindcss-animate"), darkPalette.plugin],
 } 
