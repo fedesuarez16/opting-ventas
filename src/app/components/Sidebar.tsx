@@ -347,6 +347,11 @@ const Sidebar: React.FC<SidebarProps> = ({ onCollapse }) => {
         </ScrollArea>
 
         {/* Footer */}
+        {collapsed && (
+          <div className="flex justify-center border-t border-border p-3">
+            <ThemeToggle />
+          </div>
+        )}
         {!collapsed && (
           <div className="border-t border-border p-3">
             <div className="flex items-center gap-2.5 rounded-md px-2 py-1.5 hover:bg-accent/60 transition-colors">
